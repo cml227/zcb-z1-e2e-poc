@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 3,
+  "builtAt": "2026-06-10T06:02:24.544Z",
+  "bizId": "zcb-z1-e2e-poc",
+  "keyVersion": "v1",
+  "wasmObfuscated": true,
+  "dataPlane": {
+    "contractVersion": "2.0.0",
+    "collections": {
+      "packs": {
+        "indexPath": "collections/packs/index.json",
+        "idMapPath": "collections/packs/id-map.json",
+        "itemPathPattern": "collections/packs/by-id/{id}.json",
+        "schemaRef": "schemas/packs.v1.json",
+        "metadataFields": [
+          "title",
+          "description",
+          "cover",
+          "status",
+          "createdAt",
+          "updatedAt"
+        ],
+        "searchableFields": [
+          "metadata.title",
+          "metadata.description",
+          "attributes.tags"
+        ],
+        "defaultSort": "updatedAt:desc"
+      }
+    }
+  },
+  "capabilities": {
+    "collections": true,
+    "getById": true,
+    "list": true,
+    "search": true,
+    "refresh": true
+  },
+  "summary": {
+    "totalFiles": 19,
+    "totalSizeBytes": 232083,
+    "prefixes": [
+      "collections/",
+      "packs/",
+      "schemas/"
+    ]
+  },
+  "search": {
+    "enabled": true,
+    "tier": 1,
+    "entryCount": 1
+  },
+  "manifest": {
+    "filename": "2c398a54121e22de2c11ae3646f3434544ce667d6db73f31f287a3137b0af398.enc",
+    "algorithm": "aes-256-gcm",
+    "ivBase64": "pBZqVvj9oKiBI72w",
+    "tagBase64": "bQnfbhhR/eYZ/JA/q+3ijQ==",
+    "ivLen": 12,
+    "tagLen": 16,
+    "plaintextLen": 6465,
+    "ciphertextLen": 6465
+  },
+  "wasm": {
+    "filename": "2dc3abe1a4430a49f57fe1981faa33bc455eed24f5dac09a66d7a6f0628186e8.enc",
+    "algorithm": "aes-256-gcm",
+    "ivBase64": "dXb9rqQWM0d68axE",
+    "tagBase64": "noQKxTEgFjut3mYctSVm2g==",
+    "ivLen": 12,
+    "tagLen": 16,
+    "plaintextLen": 29404,
+    "ciphertextLen": 29404
+  },
+  "anchors": [
+    {
+      "index": 2,
+      "filename": "79fb4e9462279001b3f305c8e90b273c1db6869ecb15db85676f99b69e4eb1c0.enc"
+    },
+    {
+      "index": 3,
+      "filename": "d4677c4b8cff467302efb9c6711c24916ac780f0fe88a9b068b8e924c5812559.enc"
+    },
+    {
+      "index": 4,
+      "filename": "13f2fabc0e2b12f6ee151692fc9bd5cf0027a95de41e402730753f987d535db9.enc"
+    }
+  ]
+}
